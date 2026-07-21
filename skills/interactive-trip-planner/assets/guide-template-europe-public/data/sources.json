@@ -1,0 +1,8 @@
+[
+  {"id":"art-basel-paris-2026","title":"Art Basel Paris 2026","url":"https://www.artbasel.com/Paris?lang=en","type":"official","checkedAt":"2026-07-17","supports":["event-date","venue","opening-hours"],"recheckBefore":"2026-10-01","notes":"官方已公布 2026-10-23 至 2026-10-25；购票前复核时段和公共项目。"},
+  {"id":"salon-chocolat-2026","title":"Salon du Chocolat Paris 2026","url":"https://www.salon-du-chocolat.com/fr-FR/paris/","type":"official","checkedAt":"2026-07-17","supports":["event-date","venue"],"recheckBefore":"2026-10-01","notes":"官方已公布 2026-10-28 至 2026-11-01；临近复核票务和节目表。"},
+  {"id":"barcelona-castanyada-official","title":"Barcelona autumn traditions","url":"https://www.barcelonaturisme.com/wv3/ca/page/5343/descobriu-el-captivador-encant-tardorenc-de-barcelona.html","type":"official","checkedAt":"2026-07-17","supports":["festival-tradition","festival-date"],"recheckBefore":"2026-10-10","notes":"确认 10 月 31 日 Castanyada 的栗子、红薯和 panellets 传统；具体节目待复核。"},
+  {"id":"catalonia-all-saints","title":"Tots Sants and La Castanyada","url":"https://patrimonifestiu.cultura.gencat.cat/Tots-Sants-Barcelona-la-Castanyada","type":"official","checkedAt":"2026-07-17","supports":["festival-context","festival-date"],"recheckBefore":"2026-10-10","notes":"用于确认诸圣节与 Castanyada 的文化语境，不代替具体场馆开放信息。"},
+  {"id":"paris-tourism","title":"Paris je t'aime","url":"https://parisjetaime.com/eng/","type":"official","checkedAt":"2026-07-17","supports":["area-context","visitor-information"],"recheckBefore":"2026-10-01","notes":"用于城市和街区背景。"},
+  {"id":"barcelona-tourism","title":"Barcelona Tourism","url":"https://www.barcelonaturisme.com/wv3/en/","type":"official","checkedAt":"2026-07-17","supports":["area-context","visitor-information"],"recheckBefore":"2026-10-01","notes":"用于城市和街区背景。"}
+]
